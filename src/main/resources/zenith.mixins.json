@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.zenith.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientPlayerEntityMixin",
+    "LivingEntityMixin",
+    "BlockMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
